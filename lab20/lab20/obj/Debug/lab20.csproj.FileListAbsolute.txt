@@ -1,0 +1,11 @@
+C:\Users\user\Documents\коледж\КПЗ\lab20\lab20\bin\Debug\lab20.exe.config
+C:\Users\user\Documents\коледж\КПЗ\lab20\lab20\bin\Debug\lab20.exe
+C:\Users\user\Documents\коледж\КПЗ\lab20\lab20\bin\Debug\lab20.pdb
+C:\Users\user\Documents\коледж\КПЗ\lab20\lab20\obj\Debug\lab20.csproj.AssemblyReference.cache
+C:\Users\user\Documents\коледж\КПЗ\lab20\lab20\obj\Debug\lab20.Form1.resources
+C:\Users\user\Documents\коледж\КПЗ\lab20\lab20\obj\Debug\lab20.Properties.Resources.resources
+C:\Users\user\Documents\коледж\КПЗ\lab20\lab20\obj\Debug\lab20.csproj.GenerateResource.cache
+C:\Users\user\Documents\коледж\КПЗ\lab20\lab20\obj\Debug\lab20.csproj.CoreCompileInputs.cache
+C:\Users\user\Documents\коледж\КПЗ\lab20\lab20\obj\Debug\lab20.exe
+C:\Users\user\Documents\коледж\КПЗ\lab20\lab20\obj\Debug\lab20.pdb
+C:\Users\user\Documents\коледж\КПЗ\lab20\lab20\obj\Debug\lab20.exe.config
